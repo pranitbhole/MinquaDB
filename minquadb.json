@@ -1,0 +1,47 @@
+{
+    "products": [
+        {
+            "name": "Laptop",
+            "price": 1200,
+            "category": "Electronics",
+            "stock": 15,
+            "_id": "0173ad69-bcb5-48b1-b8f0-250982d74276"
+        },
+        {
+            "name": "Smartphone",
+            "price": 800,
+            "category": "Electronics",
+            "stock": 30,
+            "_id": "22fe6bf1-736f-46a0-9d6e-7e62193731bf"
+        },
+        {
+            "name": "Desk Chair",
+            "price": 150,
+            "category": "Furniture",
+            "stock": 20,
+            "_id": "090bf26c-a83b-420a-b2d1-b8d45fce4857"
+        },
+        {
+            "name": "Pen",
+            "price": 2,
+            "category": "Stationery",
+            "stock": 100,
+            "_id": "473f6fd7-00b5-43cd-9e28-65cc3655acf0"
+        }
+    ],
+    "users": [
+        {
+            "name": "Alice",
+            "age": 25,
+            "_id": "218573ee-3543-4aa2-9c04-05c57f52f11c"
+        }
+    ],
+    "itam": [
+        {
+            "name": "pranit",
+            "age": "24",
+            "desg": "trainee",
+            "_id": "e9caa30e-15d3-4b72-a13b-8e1f0724591a"
+        }
+    ]
+}
